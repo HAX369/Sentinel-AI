@@ -1,0 +1,8 @@
+{
+  "name": "Sentinel AI",
+  "description": "Real-time tactical video threat detection and response dashboard powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
